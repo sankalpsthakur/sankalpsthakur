@@ -16,4 +16,4 @@ I started in pump manufacturing. These days I work on the software between a fie
 
 I edit archival talks into stories about computing on [Transient Systems](https://www.youtube.com/@transientsystems). Start with [Grace Hopper on the most dangerous phrase](https://www.youtube.com/watch?v=26AaDEPRhIE). I also write about [where green hydrogen makes sense](https://x.com/sankalpsthakur/status/1866138078861271463) and [how geography shapes the power grid](https://x.com/sankalpsthakur/status/2049456128376066454).
 
-[kaggle](https://www.kaggle.com/sankalpsthakur) · [youtube](https://www.youtube.com/@transientsystems) · [linkedin](https://www.linkedin.com/in/sankalpthakur/) · [x](https://x.com/sankalpsthakur) · [email](mailto:sankalp@transientlabs.ai)
+[kaggle](https://www.kaggle.com/sankalpsthakur) · [hugging face](https://huggingface.co/sankalpsthakur) · [youtube](https://www.youtube.com/@transientsystems) · [linkedin](https://www.linkedin.com/in/sankalpthakur/) · [x](https://x.com/sankalpsthakur) · [email](mailto:sankalp@transientlabs.ai)
